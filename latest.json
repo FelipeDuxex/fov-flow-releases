@@ -1,31 +1,31 @@
 {
-  "version": "1.7.24",
+  "version": "1.7.25",
   "notes": "Windows x64 e macOS universal. M1 físico e uso completo Flow/Premiere pendentes para validação em equipe.",
-  "pub_date": "2026-10-20T19:26:22.552Z",
+  "pub_date": "2026-11-05T16:26:27.200Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaGozek5qdFIyS3l3bUx0SnBoMnJBL2Npek1kUnVDNzJuVlVueENrdU8yL3JMRXNycjZDSHZ5ZDFCa0lGNVB1Ylo1dmFVb0RTY21ZS0xoL2oxYlpDL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTIzODE0CWZpbGU6Rk9WIEZMT1dfMS43LjI0X3g2NC1zZXR1cC5leGUKbE9UMHdwTVRxNjVzQk1kMERibEIwenRuZmVzYWVyeXBmemU5V0hxWTZiUi93eTVrRTZielZoYXhFTXUvOVpQd3VuS3ovUFZSZ2RLcmhuWmdsSXZsQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.24/FOV.FLOW_1.7.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaG54OWsvZUdHVHNjR0wwTHlxOXFic2VPckY5V283cm5aMUlSVUdvekN5aFhyUGJpR3c2Q29MVDAyZUZuYis1SlhJZW02RHRRdm5hM3VQaXpYNXFvOVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzODk0MDQ5CWZpbGU6Rk9WIEZMT1dfMS43LjI1X3g2NC1zZXR1cC5leGUKeEtIVTJYMzN5R29KbVB4NlY2ckl0RGVjUGR4ayt0L3VnTmJmam5uc2x6L2QwVm50d3liWExGZnhQelFicFFxL2tqUE1mWjVpTzJmODJBaHNjMUl5Q2c9PQo=",
+      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.25/FOV.FLOW_1.7.25_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaGozek5qdFIyS3l3bUx0SnBoMnJBL2Npek1kUnVDNzJuVlVueENrdU8yL3JMRXNycjZDSHZ5ZDFCa0lGNVB1Ylo1dmFVb0RTY21ZS0xoL2oxYlpDL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTIzODE0CWZpbGU6Rk9WIEZMT1dfMS43LjI0X3g2NC1zZXR1cC5leGUKbE9UMHdwTVRxNjVzQk1kMERibEIwenRuZmVzYWVyeXBmemU5V0hxWTZiUi93eTVrRTZielZoYXhFTXUvOVpQd3VuS3ovUFZSZ2RLcmhuWmdsSXZsQVE9PQo=",
-      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.24/FOV.FLOW_1.7.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaG54OWsvZUdHVHNjR0wwTHlxOXFic2VPckY5V283cm5aMUlSVUdvekN5aFhyUGJpR3c2Q29MVDAyZUZuYis1SlhJZW02RHRRdm5hM3VQaXpYNXFvOVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzODk0MDQ5CWZpbGU6Rk9WIEZMT1dfMS43LjI1X3g2NC1zZXR1cC5leGUKeEtIVTJYMzN5R29KbVB4NlY2ckl0RGVjUGR4ayt0L3VnTmJmam5uc2x6L2QwVm50d3liWExGZnhQelFicFFxL2tqUE1mWjVpTzJmODJBaHNjMUl5Q2c9PQo=",
+      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.25/FOV.FLOW_1.7.25_x64-setup.exe"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaG1JMitENHJNSlgzSGFKUWNHRklPa2Jla1JvcFZBZjNYT3lsbzhaWEt0aitkWXpXU0RiRVU1U0dsWUhYWFFBSVhrUzdVQ2RBQXg3OUowbk5zTUpBZndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTI0Mzc3CWZpbGU6Rk9WIEZMT1cuYXBwLnRhci5negpld0ZBWkNYRzdHRnFSKzRsNlZaeXVWb3RiRlBwaVlWWk4ySEdvZVcxZURQMlgrRHJ6cXRUNEZmOGRkQ1NVenpLYS9nRm9SWnQxMlpsc2NEUU1kOXVDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.24/FOV.FLOW_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaGxVT2o5dzBkbUtITDQxNmhtWjE0RzQxcnlibjltY2k1M01oWWZBcHRTYWxhZDdSZDRKSGc2YnhUVFN3TGc0T2l0azJpeXdUY1hPWVlrVUttSURpSXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzODk1OTgxCWZpbGU6Rk9WIEZMT1cuYXBwLnRhci5negpQbDhEVjZLZGhGRXByOVJxbmVCMi9DL3RTL1RyTEpkL3ZPZm5MWlVlR0xSNWVrSDJRbHJ3bnVBRGFKaUI1c3JMZjBIT1ZYQkw3VEg1SFBaNXRJamdEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.25/FOV.FLOW_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaG1JMitENHJNSlgzSGFKUWNHRklPa2Jla1JvcFZBZjNYT3lsbzhaWEt0aitkWXpXU0RiRVU1U0dsWUhYWFFBSVhrUzdVQ2RBQXg3OUowbk5zTUpBZndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTI0Mzc3CWZpbGU6Rk9WIEZMT1cuYXBwLnRhci5negpld0ZBWkNYRzdHRnFSKzRsNlZaeXVWb3RiRlBwaVlWWk4ySEdvZVcxZURQMlgrRHJ6cXRUNEZmOGRkQ1NVenpLYS9nRm9SWnQxMlpsc2NEUU1kOXVDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.24/FOV.FLOW_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaGxVT2o5dzBkbUtITDQxNmhtWjE0RzQxcnlibjltY2k1M01oWWZBcHRTYWxhZDdSZDRKSGc2YnhUVFN3TGc0T2l0azJpeXdUY1hPWVlrVUttSURpSXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzODk1OTgxCWZpbGU6Rk9WIEZMT1cuYXBwLnRhci5negpQbDhEVjZLZGhGRXByOVJxbmVCMi9DL3RTL1RyTEpkL3ZPZm5MWlVlR0xSNWVrSDJRbHJ3bnVBRGFKaUI1c3JMZjBIT1ZYQkw3VEg1SFBaNXRJamdEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.25/FOV.FLOW_universal.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaG1JMitENHJNSlgzSGFKUWNHRklPa2Jla1JvcFZBZjNYT3lsbzhaWEt0aitkWXpXU0RiRVU1U0dsWUhYWFFBSVhrUzdVQ2RBQXg3OUowbk5zTUpBZndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTI0Mzc3CWZpbGU6Rk9WIEZMT1cuYXBwLnRhci5negpld0ZBWkNYRzdHRnFSKzRsNlZaeXVWb3RiRlBwaVlWWk4ySEdvZVcxZURQMlgrRHJ6cXRUNEZmOGRkQ1NVenpLYS9nRm9SWnQxMlpsc2NEUU1kOXVDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.24/FOV.FLOW_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaGxVT2o5dzBkbUtITDQxNmhtWjE0RzQxcnlibjltY2k1M01oWWZBcHRTYWxhZDdSZDRKSGc2YnhUVFN3TGc0T2l0azJpeXdUY1hPWVlrVUttSURpSXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzODk1OTgxCWZpbGU6Rk9WIEZMT1cuYXBwLnRhci5negpQbDhEVjZLZGhGRXByOVJxbmVCMi9DL3RTL1RyTEpkL3ZPZm5MWlVlR0xSNWVrSDJRbHJ3bnVBRGFKaUI1c3JMZjBIT1ZYQkw3VEg1SFBaNXRJamdEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.25/FOV.FLOW_universal.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaG1JMitENHJNSlgzSGFKUWNHRklPa2Jla1JvcFZBZjNYT3lsbzhaWEt0aitkWXpXU0RiRVU1U0dsWUhYWFFBSVhrUzdVQ2RBQXg3OUowbk5zTUpBZndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTI0Mzc3CWZpbGU6Rk9WIEZMT1cuYXBwLnRhci5negpld0ZBWkNYRzdHRnFSKzRsNlZaeXVWb3RiRlBwaVlWWk4ySEdvZVcxZURQMlgrRHJ6cXRUNEZmOGRkQ1NVenpLYS9nRm9SWnQxMlpsc2NEUU1kOXVDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.24/FOV.FLOW_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUckMrQkR6dTZNaGxVT2o5dzBkbUtITDQxNmhtWjE0RzQxcnlibjltY2k1M01oWWZBcHRTYWxhZDdSZDRKSGc2YnhUVFN3TGc0T2l0azJpeXdUY1hPWVlrVUttSURpSXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzODk1OTgxCWZpbGU6Rk9WIEZMT1cuYXBwLnRhci5negpQbDhEVjZLZGhGRXByOVJxbmVCMi9DL3RTL1RyTEpkL3ZPZm5MWlVlR0xSNWVrSDJRbHJ3bnVBRGFKaUI1c3JMZjBIT1ZYQkw3VEg1SFBaNXRJamdEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/FelipeDuxex/fov-flow-releases/main/releases/v1.7.25/FOV.FLOW_universal.app.tar.gz"
     }
   }
 }
